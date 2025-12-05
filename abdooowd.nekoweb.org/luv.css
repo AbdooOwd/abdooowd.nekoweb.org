@@ -1,0 +1,126 @@
+/*
+    This style is used for index.html
+*/
+
+html {
+    background-color: var(--html-bg);
+}
+
+body {
+    margin: 0;
+}
+
+#start-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4vh;
+    
+    position: fixed;
+    top: 0;
+    height: 100%;
+    width: 100%;
+
+    color: var(--light-text);
+    background-color: var(--html-bg);
+}
+
+#site-ascii-container {
+    margin-left: 10%;
+    display: inline-grid;
+}
+
+#site-ascii {
+    text-align: center;
+    white-space: pre;
+    
+    margin: 0;
+    grid-column: 1;
+}
+
+#site-dedicace {
+    grid-column: 2;
+    align-self: end;
+    padding-bottom: 25%;
+}
+
+#enter-btn {
+    font-size: 1.4rem;
+
+    height: 10vh;
+    width: 20vw;
+    min-width: 120px;
+}
+
+#audio-switch-btn {
+    padding: 1vh 2vw;
+}
+
+
+#avatar-subtext {
+    color: var(--light-text);
+    font-size: 0.68rem;
+}
+
+#el-board {
+    display: flex;
+
+    border-style: solid;
+    border-color: var(--light-text);
+
+    margin: 10vh auto;
+
+    max-width: 80vw;
+    min-height: 80vh;
+}
+
+#the-rest {
+    flex: 1; /* Take the remaining space */
+    padding: 2vh 2vw;
+
+    color: var(--light-text);
+    border-style: solid;
+    border-bottom: none;
+    border-top: none;
+    border-right: none;
+    /*background-color: var(--light-bg);*/
+}
+
+#profile-bar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    flex-shrink: 0;
+
+    width: 160px;
+    height: 80vh;
+    padding: 3vh 2vw;
+
+    /*background-color: var(--bg);*/
+}
+
+#THE-footer {
+    display: flex;
+    flex-direction: column;
+
+    width: 40%;
+    min-width: 360px;
+
+    padding-top: 3vh;
+    padding-bottom: 2vh;
+    border-style: solid;
+    border-bottom: none;
+
+    margin: 0 auto; /* the dirty way to center something... */
+
+    color: #b7e9c5;
+    font-size: 0.8rem;
+    /*background-color: var(--bg);*/
+}
+
+/* HAHA - center every item of THE footer */
+#THE-footer * {
+    margin: 0 auto;
+}

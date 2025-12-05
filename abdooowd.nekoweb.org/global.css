@@ -1,0 +1,26 @@
+*:root {
+    --html-bg: #242b27;
+    --bg: #2d4236;
+    --light-bg: #3a614b;
+    --light-text: #9db4a3;
+    --sub-text: #9db4a3;
+}
+
+* {
+    font-family:'Courier New', Courier, monospace;
+}
+
+.img-subtitle {
+    color: grey;
+    font-size: 0.8rem;
+}
+
+.matrix-btn {
+    cursor: pointer;
+
+    background-color: transparent;
+    border-style: solid;
+    border-color: var(--light-text);
+
+    color: var(--light-text);
+}
